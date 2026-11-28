@@ -7,6 +7,9 @@
 
 This document provides a comprehensive, tested guide for transforming the **Reliance Jio Set-Top Box (Model JMSB200Av2)** running **Android 11** into an open, fully functional Android TV box.
 
+> [!TIP]
+> **New to ADB or scripts?** Start with [**Lesson 1: The Basics**](../../guides/01-beginner-basics.md) and [**Lesson 2: How to Run Commands**](../../guides/02-how-to-run-scripts.md) first — everything is explained step by step.
+
 ---
 
 ## 📸 Visual Showcase
@@ -158,7 +161,7 @@ JioTV+ (`com.jio.media.jiotvplus`) requires a Jio connection (JioFiber / AirFibe
 * **Workarounds:**
   1. Route STB traffic through a Jio 4G/5G mobile hotspot.
   2. Use standalone OTT apps (Hotstar, SonyLIV, Zee5, Prime Video) which work across all ISPs.
-  3. Use universal IPTV players (e.g., [**FreeView-IPTV: 500+ Zero-Subscription Live Channels Guide**](../../docs/free_live_tv_500_channels.md)).
+  3. Use universal IPTV players (e.g., [**FreeView-IPTV: 500+ Zero-Subscription Live Channels Guide**](../../guides/03-free-live-tv-iptv.md)).
 
 ---
 
